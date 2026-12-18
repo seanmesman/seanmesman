@@ -22,4 +22,5 @@ JavaScript · TypeScript · React · Node.js · Express · Python · FastAPI · 
 
 ### Contact
 
-📫 [sean.mesman@gmail.com](mailto:sean.mesman@gmail.com)
+📫 [sean.mesman@gmail.com](mailto:sean.mesman@gmail.com)  
+🌐 Portfolio: [seanmesman.github.io/portfolio](https://seanmesman.github.io/portfolio/)
