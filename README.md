@@ -14,7 +14,7 @@ Second-year Bachelor student at **Epitech Toulouse** (web development, data and 
 | [**NextBuy**](https://github.com/seanmesman/Next-buy-Prediction) | Team data project on 13.7 M grocery order lines: data cleaning, exploratory analysis and a buyer-profile classifier (Random Forest, 92.5 % accuracy). |
 | [**Alice-AI**](https://github.com/seanmesman/Alice-Ai) | Python NLP engine that builds a "book card" from any Project Gutenberg book: LDA topics, named entities, summary, similar books. |
 | [**CodeWash**](https://github.com/seanmesman/codewash) | Two-person takeover of a React 19 + Electron educational game: characterization tests, CI quality gate, refactoring, ADRs. |
-| [**Antidote**](https://store.steampowered.com/app/4731210/Antidote/) | Roguelike FPS released on Steam under my studio, LeThur Studio. |
+| [**Antidote**](https://store.steampowered.com/app/4731210/Antidote/) | Roguelike FPS released on Steam by a friend's studio. One-month internship on it (late May to late June): development, level design, marketing and video editing. |
 
 ### Stack
 
